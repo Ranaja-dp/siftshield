@@ -3,6 +3,7 @@
 
   <br />
 
+  [![Live demo](https://img.shields.io/badge/Live%20demo-Open%20SiftShield-69ddb7.svg)](https://ranaja-dp.github.io/siftshield/)
   [![CI](https://github.com/Ranaja-dp/siftshield/actions/workflows/ci.yml/badge.svg)](https://github.com/Ranaja-dp/siftshield/actions/workflows/ci.yml)
   [![CodeQL](https://github.com/Ranaja-dp/siftshield/actions/workflows/codeql.yml/badge.svg)](https://github.com/Ranaja-dp/siftshield/actions/workflows/codeql.yml)
   [![License: MIT](https://img.shields.io/badge/License-MIT-8ee5d2.svg)](LICENSE)
@@ -11,12 +12,24 @@
 
   **A private second opinion for suspicious links, messages and QR codes.**
 
+  **[Launch SiftShield](https://ranaja-dp.github.io/siftshield/)** | [View source on GitHub](https://github.com/Ranaja-dp/siftshield)
+
   [Features](#what-it-does) · [How it works](#how-it-works) · [Run locally](#run-locally) · [Security](SECURITY.md) · [Roadmap](docs/roadmap.md)
 </div>
 
 ---
 
 > **Project status: active MVP.** SiftShield is an assistive, local-first checker—not an antivirus product, a verified fraud classifier or a guarantee of safety. Its rule set has not been calibrated against a representative real-world scam dataset.
+
+## Try it online
+
+**[Open the live SiftShield app](https://ranaja-dp.github.io/siftshield/)**. No account, installation or submitted-content upload is required.
+
+- On desktop, open the link and paste a suspicious URL or message, or upload a QR-code image.
+- On mobile, open the link in your browser and use its **Add to Home Screen** option to install the app.
+- After the first successful load, the app shell and visited application assets are cached for offline use. The first visit still requires a connection.
+
+SiftShield never opens the submitted destination automatically. Read the result as a set of heuristic warning signals, not a safety certificate.
 
 ## Why SiftShield
 

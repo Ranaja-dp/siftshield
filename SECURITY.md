@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-The `main` branch is the actively maintained development line. Version 0.2.0 is an early MVP release; it is not a security certification or a production fraud-detection guarantee.
+The `main` branch is the actively maintained development line. The 0.2.x releases are early MVP versions; they are not a security certification or a production fraud-detection guarantee.
 
 ## Reporting a vulnerability
 
@@ -22,4 +22,4 @@ SiftShield is for personal safety education and defensive inspection. It must no
 
 ## Browser security controls
 
-The application includes a restrictive Content Security Policy in `index.html` and a host-level header template in `public/_headers`. If your hosting provider does not support the `_headers` convention, configure equivalent response headers at the hosting layer. Do not loosen the policy to load third-party scripts, analytics, fonts or scanners without reviewing the privacy and security impact.
+Production builds include a Content Security Policy meta tag that limits scripts, connections and other resource types to the same origin while allowing local QR image processing. The policy is generated at build time so Vite's development server can retain its local hot-module connection. The HTML meta policy cannot enforce directives such as `frame-ancestors`; the `public/_headers` template provides additional response headers on hosts that support that convention. GitHub Pages does not apply `_headers` as response headers, so those host-level protections are not active on the GitHub Pages deployment.

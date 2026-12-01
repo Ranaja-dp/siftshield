@@ -2,6 +2,14 @@
 
 All notable user-facing changes are documented here.
 
+## 0.2.1 — 2026-12-01
+
+- Scoped service-worker cache cleanup to SiftShield-owned caches so unrelated applications on the same origin are preserved.
+- Added a production Content Security Policy for same-origin resources and local QR image processing.
+- Improved search and social sharing metadata with a canonical URL, absolute Open Graph image, and a 1200 × 630 preview.
+- Added a public sitemap and a prominent live-demo path in the repository documentation.
+- Clarified which security headers GitHub Pages does not apply.
+
 ## 0.2.0 — 2026-12-01
 
 - Added configurable input-size limits for URLs and messages.

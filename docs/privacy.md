@@ -1,6 +1,6 @@
 # Privacy model
 
-SiftShield 0.2.0 is a browser-local utility. It has no application backend, account system, analytics SDK, remote AI service or automatic threat-intelligence lookup.
+SiftShield 0.2.1 is a browser-local utility. It has no application backend, account system, analytics SDK, remote AI service or automatic threat-intelligence lookup.
 
 ## What is processed
 

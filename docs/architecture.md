@@ -2,7 +2,7 @@
 
 ## Overview
 
-SiftShield 0.2.0 is a client-side progressive web application. Its defining architectural choice is that submitted links, messages and QR payloads are analysed in the browser. The MVP has no analysis API and does not contact submitted destinations. The user can export a metadata-only CSV from local history.
+SiftShield 0.2.1 is a client-side progressive web application. Its defining architectural choice is that submitted links, messages and QR payloads are analysed in the browser. The MVP has no analysis API and does not contact submitted destinations. The user can export a metadata-only CSV from local history.
 
 ```mermaid
 flowchart TD
@@ -22,7 +22,8 @@ flowchart TD
 - **Analysis domain:** pure functions in `src/lib/analyzer.ts`. The analyzer has no network, storage or browser side effects, making it straightforward to test.
 - **QR decoding:** `jsqr` reads PNG, JPEG and WebP images locally. The decoded payload is passed to the same analyzer; it is never opened automatically.
 - **Local persistence:** browser `localStorage` stores only scan kind, timestamp, assessment band and numeric signal score. Raw input is not persisted.
-- **PWA shell:** `public/manifest.webmanifest` and `public/sw.js` provide installation metadata and offline shell/resource caching.
+- **PWA shell:** `public/manifest.webmanifest` and `public/sw.js` provide installation metadata and offline shell/resource caching. Cache cleanup is limited to SiftShield-owned cache names so caches belonging to other applications on the same origin are preserved.
+- **Production browser policy:** the build adds a Content Security Policy meta tag that restricts scripts, connections and other resources to the same origin, while allowing the local QR image blob. The host header template provides additional response-header protections where supported.
 
 ## Assessment model
 

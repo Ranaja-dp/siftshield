@@ -1,0 +1,24 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+tsconfig.tsbuildinfo
+
+# Test and browser artifacts
+playwright-report/
+test-results/
+coverage/
+# Deployment tooling
+.netlify/
+.vercel/
+.wrangler/
+# OS/editor metadata
+Thumbs.db
+.DS_Store

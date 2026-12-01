@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a useful, privacy-respecting improvement.
+title: "feature: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What user problem would this solve?
+      description: Focus on the problem rather than a proposed implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Privacy, safety or false-positive trade-offs
+      description: Explain what data would be processed and how incorrect detections might affect users.
+    validations:
+      required: false
